@@ -13,7 +13,7 @@ const CONFIG = {
   chatId:   "6194866434",                 // paste your numeric id between the quotes
   coin:     "USDT",
   network:  "TRC-20",
-  amount:   "2,000.00",
+  amount:   "2,00.00",
   explorer: "https://tronscan.org"
 };
 /* ============================================= */
